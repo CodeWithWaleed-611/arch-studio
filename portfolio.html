@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arch Studio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="max-w-360 m-auto font-(--font-main) text-[15px]">
+
+    <!-- Navbar section -->
+    <div class="p-6 sm:px-20 sm:py-12 xl:px-32">
+        <nav class="flex items-center justify-between sm:justify-start  sm:gap-x-20 relative">
+            <div>
+                <img class="w-ful" src="./assets/images/Union.png" alt="Logo Image">
+            </div>
+            <div class="hidden sm:block">
+                <ul class="flex justify-start gap-12 text-(--medium-grey)">
+                    <li class="font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a href="./portfolio.html">Portfolio</a></li>
+                    <li class="font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a href="./about-us.html">About Us</a></li>
+                    <li class="font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div id="menu-btn-open" class="justify-self-end text-2xl sm:hidden text-(--medium-grey) cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)">
+                <i class="fa-solid fa-bars"></i>
+                
+            </div>
+            <div id="menu-btn-close"  class="hidden justify-self-end text-2xl text-(--medium-grey) cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+            <div id="menu-list" class="hidden absolute -bottom-46.25 right-0 w-10/12 z-50 bg-(--very-light-grey)">
+                <ul class="list-none text-(--dark-grey)">
+                    <li><a href="./portfolio.html" class="block p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) hover:bg-(--light-grey) active:text-(--very-dark-blue) active:bg-(--light-grey)">Portfolio</a></li>
+                    <li><a href="./about-us.html" class="block p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) hover:bg-(--light-grey) active:text-(--very-dark-blue) active:bg-(--light-grey)">AboutUs</a></li>
+                    <li><a href="./contact.html" class="block p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) hover:bg-(--light-grey) active:text-(--very-dark-blue) active:bg-(--light-grey)">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    
+    <!-- Feature section -->
+    <section class="px-6 my-16 sm:px-20 xl:px-32">
+        
+        <div class="grid gap-6 grid-cols-1 lg:grid-cols-3">
+            <!-- 1 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group25.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Project Del Sol</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>View All Projects</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 2 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group10.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Project Del Sol</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>View All Projects</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 3 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Bitmap2.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Project Del Sol</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>View All Projects</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 4 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group1.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Seraph Station</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>September 2019</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 5 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group2.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Eebox Building</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>August 2017</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 6 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group3.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Federal II Tower</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>March 2017</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 7 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group4.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Grand Edelweiss Hotel</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>December 2013</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 8 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group5.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Netcry Tower</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>August 2012</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 9 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group6.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Hypers</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>January 2012</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 10 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group7.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Trinity Bank Tower</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>September 2010</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 11 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group8.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">SXIV Tower</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>March 2011</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- 12 -->
+            <div class="w-full aspect-4/3 bg-[url('./assets/images/portfolio-images/Group9.png')] bg-cover bg-center flex items-end relative sm:aspect-4/2 lg:flex-1 lg:aspect-3/4">
+                <div class="p-6 text-white">
+                    <div class="">
+                        <h3 class="text-[18px]">Project Paramour</h3>
+                    </div>
+                    <div class="text-(--light-grey)">
+                        <p>February 2008</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="sm:mt-48 lg:px-20 xl:px-32">
+        <div class="relative bg-(--very-light-grey) sm:bg-white sm:flex sm:items-center">
+            <div class="absolute -top-14 inset-x-1/4 sm:top-0 sm:inset-x-auto sm:left-0">
+                    <img src="./assets/images/Group7.png" class="w-28 m-auto lg:w-32" alt="footer-logo-image">
+                </div>
+            <div class="w-full bg-(--very-light-grey) mt-30 pt-30 text-center sm:mt-0 sm:pt-0 sm:w-5/6 sm:h-28 lg:h-32 lg:w-7/8 xl:w-11/12">
+                <ul class="list-none text-(--medium-grey) sm:h-full sm:flex sm:justify-center sm:items-center lg:gap-4">
+                    <li class="p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a href="./portfolio.html">Portfolio</a></li>
+                    <li class="p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a href="./about-us.html">AboutUs</a></li>
+                    <li class="p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a href="./contact.html">Contact</a></li>
+                </ul>
+
+                
+            </div>
+
+            <div class="w-fit text-white p-4 m-auto sm:p-0 sm:absolute sm:right-0">
+                <a href="./portfolio.html"
+                    class="bg-(--very-dark-blue) p-5 capitalize font-bold hover:bg-(--dark-grey) active:bg-(--light-grey)">
+                    see our portfolio <i class="fa-solid fa-arrow-right ml-2"></i></a>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- main javascript file -->
+    <script src="./main.js"></script>
+
+</body>
+
+</html>

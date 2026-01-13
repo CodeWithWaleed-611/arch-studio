@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme{
+    /* Why thisc custom font theme are not working */
+    --fs-xs: 15px;
+    --fs-sm: 16px;
+
+}
+
+
+/* root for custom values */
+:root{
+    --very-dark-blue: rgb(27, 29, 35);
+    --dark-grey:rgb(96, 99, 109);
+    --medium-grey:rgb(125, 130, 143);
+    --light-grey:rgb(200, 204, 216);
+    --very-light-grey:rgb(238, 239, 244);
+    --red-err: rgb(223, 86, 86);
+
+    --font-main: "League Spartan", sans-serif;
+    
+
+
+}

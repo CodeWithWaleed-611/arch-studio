@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arch Studio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="max-w-360 m-auto font-(--font-main) text-[15px]">
+
+    <!-- Navbar section -->
+    <div class="p-6 sm:px-20 sm:py-12 xl:px-32">
+        <nav class="flex items-center justify-between sm:justify-start  sm:gap-x-20 relative">
+            <div>
+                <img class="w-ful" src="./assets/images/Union.png" alt="Logo Image">
+            </div>
+            <div class="hidden sm:block">
+                <ul class="flex justify-start gap-12 text-(--medium-grey)">
+                    <li class="font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a
+                            href="./portfolio.html">Portfolio</a></li>
+                    <li class="font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a
+                            href="./about-us.html">About Us</a></li>
+                    <li class="font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)"><a
+                            href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div id="menu-btn-open"
+                class="justify-self-end text-2xl sm:hidden text-(--medium-grey) cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)">
+                <i class="fa-solid fa-bars"></i>
+
+            </div>
+            <div id="menu-btn-close"
+                class="hidden justify-self-end text-2xl text-(--medium-grey) cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+            <div id="menu-list" class="hidden absolute -bottom-46.25 right-0 w-10/12 z-1000 bg-(--very-light-grey)">
+                <ul class="list-none text-(--dark-grey)">
+                    <li><a href="./portfolio.html"
+                            class="block p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) hover:bg-(--light-grey) active:text-(--very-dark-blue) active:bg-(--light-grey)">Portfolio</a>
+                    </li>
+                    <li><a href="./about-us.html"
+                            class="block p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) hover:bg-(--light-grey) active:text-(--very-dark-blue) active:bg-(--light-grey)">AboutUs</a>
+                    </li>
+                    <li><a href="./contact.html"
+                            class="block p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) hover:bg-(--light-grey) active:text-(--very-dark-blue) active:bg-(--light-grey)">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+
+    <!-- Our Project Section -->
+    <section class="mb-64 sm:mb-0 sm:px-20 xl:px-32">
+        <div
+            class="aspect-16/12 bg-[url('./assets/images/about-us-images/Bitmapt1.png')] bg-center bg-cover relative sm:aspect-7/8 lg:w-1/2 lg:aspect-8/12 xl:aspect-8/9">
+
+            <div
+                class=" w-11/12 bg-white pl-6 sm:pl-20 sm:py-12 xl:px-32 absolute left-0 top-5/6 sm:top-auto  sm:left-auto sm:right-0 sm:-bottom-1  lg:-right-11/12 lg:w-14/12 z-50">
+                <div class="hidden sm:block absolute z-100 right-0 -top-28">
+                    <h1
+                        class="text-(--very-light-grey) font-bold sm:text-[120px] lg:text-[200px] leading-50 sm:tracking-[-3px] lg:tracking-[-5px]">
+                        Contact</h1>
+                </div>
+                <div class="py-16 w-14 hidden sm:block">
+                    <hr class="border-(--light-grey)">
+                </div>
+                <div class="py-6">
+                    <h2 class="text-[40px] font-bold md:text-[56px] leading-14 tracking-normal">Tell us about<br> your
+                        project</h2>
+                </div>
+                <div>
+                    <p class="text-(--dark-grey)">We’d love to hear more about your project. Please, leave a message
+                        below or give us a call. We have two offices, one in Texas and one in Tennessee. If you find
+                        yourself nearby, come say hello!</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact details section -->
+    <section class="px-6 my-20 sm:px-20 xl:px-32">
+        <div class="lg:flex">
+            <div class="lg:w-2/6">
+                <div class="py-16 w-14">
+                    <hr class="border-(--light-grey)">
+                </div>
+                <div class="">
+                    <h2 class="text-[40px] font-bold md:text-[56px] leading-14 tracking-0">Contact
+                        Details</h2>
+                </div>
+            </div>
+            <div class="lg:w-4/6 lg:flex lg:py-24">
+                <div class="w-full pt-8 sm:flex sm:items-center lg:flex-col lg:w-2/4">
+                    <div class="sm:w-2/4 lg:w-full">
+                        <div class="my-4">
+                            <h3 class="text-(--dark-grey) font-bold">Main Office</h3>
+                        </div>
+                        <div class="text-(--dark-grey) leading-8">
+                            <address>Mail : archone@mail.com</address>
+                            <Address>Address : 1892 Chenoweth Drive TN</Address>
+                            <address>Phone : 123-456-3451</address>
+                        </div>
+                    </div>
+                    <div class="sm:w-2/4 lg:w-full">
+                        <div class="flex gap-4 my-4 sm:justify-self-end lg:justify-self-start">
+                            <div class="font-bold">View on Map</div>
+                            <div class=""><i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full pt-8 sm:flex sm:items-center lg:flex-col lg:w-2/4">
+                    <div class="sm:w-2/4 lg:w-full">
+                        <div class="my-4">
+                            <h3 class="text-(--dark-grey) font-bold">Office 2</h3>
+                        </div>
+                        <div class="text-(--dark-grey) leading-8">
+                            <address>Mail : archtwo@mail.com</address>
+                            <Address>Address : 3399 Wines Lane TX</Address>
+                            <address>Phone : 832-123-4321</address>
+                        </div>
+                    </div>
+                    <div class="sm:w-2/4 lg:w-full">
+                        <div class="flex gap-4 my-4 sm:justify-self-end lg:justify-self-start">
+                            <div class="font-bold">View on Map</div>
+                            <div class=""><i class="fa-solid fa-arrow-right"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Map section -->
+    <section class="sm:px-20 xl:px-32">
+        <div class="w-full  aspect-9/10 max-h-112.5">
+            <a href="https://www.google.com/maps/place/Your+Address" target="_blank">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.7943986411615!2d73.06278727416492!3d33.71426867328615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbf803ff366cb%3A0xbb24516165491aeb!2sHA-TECHNOLOGIES%20(Private)%20Limited!5e0!3m2!1sen!2s!4v1768202467967!5m2!1sen!2s"
+                width="100%" height="100%" style="border: 0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe></a>
+
+            
+        </div>
+    </section>
+
+    <!-- Contact Us section -->
+     <section class="px-6 my-20 sm:px-20 xl:px-32">
+        <div class="lg:flex">
+            <div class="lg:w-2/6">
+                <div class="">
+                    <h2 class="text-[40px] font-bold md:text-[56px] leading-14 tracking-0">Contact with us</h2>
+                </div>
+            </div>
+            <div class="lg:w-4/6">
+                <div class="border-b border-b-(--very-dark-blue) p-4 pt-6">
+                    <input type="text" placeholder="Name" class="w-full focus:outline-none">
+
+                </div>
+                <div class="border-b border-b-(--very-dark-blue) p-4 pt-6">
+                    <input type="email" placeholder="Email" class="w-full focus:outline-none">
+
+                </div>
+                <div class="h-32 border-b border-b-(--very-dark-blue) p-4 pt-6">
+                    <textarea  rows="4" placeholder="Message" class="w-full  focus:outline-none  whitespace-normal"></textarea>
+                </div>
+                <div class="text-white flex justify-end">
+                    <button type="submit" class="bg-(--very-dark-blue) p-5 capitalize font-bold hover:bg-(--dark-grey) active:bg-(--light-grey) ">
+                    <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+     </section>
+
+    <!-- footer -->
+    <footer class="sm:mt-48 lg:px-20 xl:px-32">
+        <div class="relative bg-(--very-light-grey) sm:bg-white sm:flex sm:items-center">
+            <div class="absolute -top-14 inset-x-1/4 sm:top-0 sm:inset-x-auto sm:left-0">
+                <img src="./assets/images/Group7.png" class="w-28 m-auto lg:w-32" alt="footer-logo-image">
+            </div>
+            <div
+                class="w-full bg-(--very-light-grey) mt-30 pt-30 text-center sm:mt-0 sm:pt-0 sm:w-5/6 sm:h-28 lg:h-32 lg:w-7/8 xl:w-11/12">
+                <ul class="list-none text-(--medium-grey) sm:h-full sm:flex sm:justify-center sm:items-center lg:gap-4">
+                    <li
+                        class="p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)">
+                        <a href="./portfolio.html">Portfolio</a></li>
+                    <li
+                        class="p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)">
+                        <a href="./about-us.html">AboutUs</a></li>
+                    <li
+                        class="p-4 font-bold cursor-pointer hover:text-(--very-dark-blue) active:text-(--very-dark-blue)">
+                        <a href="./contact.html">Contact</a></li>
+                </ul>
+
+
+            </div>
+
+            <div class="w-fit text-white p-4 m-auto sm:p-0 sm:absolute sm:right-0">
+                <a href="./portfolio.html"
+                    class="bg-(--very-dark-blue) p-5 capitalize font-bold hover:bg-(--dark-grey) active:bg-(--light-grey)">
+                    see our portfolio <i class="fa-solid fa-arrow-right ml-2"></i></a>
+
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- main javascript file -->
+    <script src="../main.js"></script>
+
+</body>
+
+</html>
